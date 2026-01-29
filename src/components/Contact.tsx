@@ -10,7 +10,7 @@ export function Contact() {
       ),
       label: 'WhatsApp',
       value: '+60 11-2724 0842',
-      action: `https://wa.me/${businessInfo.phone}`,
+      action: `https://wa.me/601127240842`,
       actionLabel: 'Chat Now'
     },
     {
